@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripadvisor</title>
+    <link rel="icon" type="image/png" href="Images/Icon.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav__container">
+            <div class="nav__container__logo">
+                <img src="https://static.tacdn.com/img2/brand_refresh/Tripadvisor_lockup_horizontal_secondary_registered.svg"
+                    alt="Tripadvisor Logo">
+            </div>
+
+            <div class="nav__container__center">
+                <button class="plan__ai__btn">
+                    <i class="fa-solid fa-sparkles"></i> Plan with AI
+                </button>
+                <nav class="nav__container__center__links">
+                    <div class="link">Discover</div>
+                    <div class="link">Review</div>
+                    <div class="link">More</div>
+                </nav>
+            </div>
+
+            <div class="nav__container__right">
+                <button class="nav__container__currency__btn">
+                    <i class="fa-solid fa-globe"></i> INR
+                </button>
+                <button class="sign__in__btn">Sign in</button>
+            </div>
+
+            <button class="nav__hamburger" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">Where to?</h1>
+
+            <div class="search-tabs">
+                <button class="tab active">
+                    <i class="fa-solid fa-house"></i> Search All
+                </button>
+                <button class="tab">
+                    <i class="fa-solid fa-bed"></i> Hotels
+                </button>
+                <button class="tab">
+                    <i class="fa-solid fa-camera"></i> Things to Do
+                </button>
+                <button class="tab">
+                    <i class="fa-solid fa-utensils"></i> Restaurants
+                </button>
+            </div>
+
+            <div class="search-bar">
+                <div class="search-input-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" placeholder="Places to go, things to do, hotels...">
+                </div>
+                <button class="search-submit">Search</button>
+            </div>
+        </section>
+
+        <!-- Center Section -->
+        <section class="Center__section">
+            <div class="Center__container">
+                <div class="Center__container__image">
+                    <img src="Images/Center-image.jpg" alt="Tripadvisor">
+                </div>
+                <div class="Center__container__content">
+                    <h2>Find things to do for everything you're into</h2>
+                    <p>Browse 400,000+ experiences and book with us.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <h2 class="categories-title">Find things to do by interest</h2>
+            <p class="categories-subtitle">Whatever you're into, we've got it</p>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://media.istockphoto.com/id/532189860/photo/himalayan-trekking.webp?a=1&b=1&s=612x612&w=0&k=20&c=L3qTklO5gj8ljxR1saf-Qr0w2zuUuXE-IC-Q630xhzA="
+                        alt="Outdoors category">
+                    <div class="card-overlay"></div>
+                    <div class="card-title">Outdoors</div>
+                </div>
+                <div class="category-card">
+                    <img src="https://plus.unsplash.com/premium_photo-1668703459488-66a7445df882?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGZlYXN0fGVufDB8fDB8fHww"
+                        alt="Food category">
+                    <div class="card-overlay"></div>
+                    <div class="card-title">Food</div>
+                </div>
+                <div class="category-card">
+                    <img src="https://media.istockphoto.com/id/658871288/photo/sacred-flowers-are-taken-for-worship-on-hand-at-river-ganges.webp?a=1&b=1&s=612x612&w=0&k=20&c=wjO66-Xeb50CU2Z1u8cigASWZFlE5FO6DtZrVzzedB4="
+                        alt="Culture category">
+                    <div class="card-overlay"></div>
+                    <div class="card-title">Culture</div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1617994679330-2883951d0073?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHVuZGVyd2F0ZXIlMjB3b3JsZHxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="Water category">
+                    <div class="card-overlay"></div>
+                    <div class="card-title">Water</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiences Section -->
+        <section class="experiences-section">
+            <h2 class="categories-title">Adrenaline Rush</h2>
+            <p class="categories-subtitle">Exhilarating experiences to satisfy your inner thrill-seeker</p>
+
+            <div class="carousel-container">
+                <div class="categories-grid">
+                    <div class="experience-card">
+                        <div class="experience-card__image-container">
+                            <img src="https://images.unsplash.com/photo-1630879937467-4afa290b1a6b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2t5JTIwZGl2aW5nfGVufDB8fDB8fHww"
+                                class="experience-card__img" alt="Skydiving">
+                            <div class="experience-card__heart">
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <div class="experience-card__title">Tandem Skydiving over Palm Jumeirah</div>
+                        <div class="experience-card__rating">
+                            5.0
+                            <div class="experience-card__rating-dots">
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                            </div>
+                            <div class="experience-card__reviews">(1,245)</div>
+                        </div>
+                        <div class="experience-card__price">from <b>₹24,999</b> per adult</div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-card__image-container">
+                            <img src="https://images.unsplash.com/photo-1546779175-a70fdbd4481d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHBhcmFnbGlkaW5nfGVufDB8fDB8fHww"
+                                class="experience-card__img" alt="ParaGliding">
+                            <div class="experience-card__heart">
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <div class="experience-card__title">Extreme Para Gliding in Vegas</div>
+                        <div class="experience-card__rating">
+                            4.9
+                            <div class="experience-card__rating-dots">
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle-half-stroke"></i>
+                            </div>
+                            <div class="experience-card__reviews">(892)</div>
+                        </div>
+                        <div class="experience-card__price">from <b>₹15,450</b> per adult</div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-card__image-container">
+                            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=500&auto=format&fit=crop"
+                                class="experience-card__img" alt="Surfing">
+                            <div class="experience-card__heart">
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <div class="experience-card__title">Advanced Surfing Lessons in Bali</div>
+                        <div class="experience-card__rating">
+                            4.8
+                            <div class="experience-card__rating-dots">
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                            </div>
+                            <div class="experience-card__reviews">(430)</div>
+                        </div>
+                        <div class="experience-card__price">from <b>₹4,200</b> per adult</div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-card__image-container">
+                            <img src="https://images.unsplash.com/photo-1506462945848-ac8ea6f609cc?w=500&auto=format&fit=crop"
+                                class="experience-card__img" alt="Helicopter Tour">
+                            <div class="experience-card__heart">
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <div class="experience-card__title">Grand Canyon Helicopter Landing Tour</div>
+                        <div class="experience-card__rating">
+                            4.7
+                            <div class="experience-card__rating-dots">
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle"></i>
+                                <i class="fa-solid fa-circle-half-stroke"></i>
+                            </div>
+                            <div class="experience-card__reviews">(3,102)</div>
+                        </div>
+                        <div class="experience-card__price">from <b>₹32,100</b> per adult</div>
+                    </div>
+                </div>
+                <!-- Next button -->
+                <button class="carousel-next-btn">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Iconic Places Section -->
+        <section class="iconic-places-section">
+            <h2 class="categories-title">Iconic places you need to see in India</h2>
+
+            <div class="carousel-container">
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <img src="https://plus.unsplash.com/premium_photo-1661962428918-6a57ab674e23?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmFqYXN0aGFufGVufDB8fDB8fHww"
+                            alt="Rajasthan">
+                        <div class="card-overlay"></div>
+                        <div class="card-title">Rajasthan</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://plus.unsplash.com/premium_photo-1671358446946-8bd43ba08a6a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Z29hJTIwYmVhY2hlc3xlbnwwfHwwfHx8MA%3D%3D"
+                            alt="Goa">
+                        <div class="card-overlay"></div>
+                        <div class="card-title">Goa</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a2FzaG1pcnxlbnwwfHwwfHx8MA%3D%3D"
+                            alt="Kashmir">
+                        <div class="card-overlay"></div>
+                        <div class="card-title">Kashmir</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1524613032530-449a5d94c285?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGluZGlhfGVufDB8fDB8fHww"
+                            alt="Agra">
+                        <div class="card-overlay"></div>
+                        <div class="card-title">Agra</div>
+                    </div>
+                </div>
+                <!-- Next button -->
+                <button class="carousel-next-btn">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Awards Section -->
+    <section class="awards-section">
+        <div class="awards__container">
+            <div class="awards__content">
+                <div class="awards__badge">
+                    <i class="fa-brands fa-tripadvisor owl-icon"></i>
+                    <div class="badge-year">2026</div>
+                </div>
+                <h2 class="awards__title">Travellers' Choice Awards Best of the Best</h2>
+                <p class="awards__subtitle">Among our top 1% of places, stays, eats, and experiences—decided by you.</p>
+                <button class="awards__btn">See the winners</button>
+            </div>
+            <div class="awards__graphic">
+                <div class="awards__yellow-circle"></div>
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/07/a8/2c/caption.jpg?w=1000&h=-1&s=1"
+                    class="awards__image" alt="Best of the Best">
+                <div class="awards__green-circle"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__column">
+                <h3>About Tripadvisor</h3>
+                <ul>
+                    <li>
+                        <div class="link">About Us</div>
+                    </li>
+                    <li>
+                        <div class="link">Press</div>
+                    </li>
+                    <li>
+                        <div class="link">Careers</div>
+                    </li>
+                    <li>
+                        <div class="link">Trust & Safety</div>
+                    </li>
+                    <li>
+                        <div class="link">Contact us</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h3>Explore</h3>
+                <ul>
+                    <li>
+                        <div class="link">Write a review</div>
+                    </li>
+                    <li>
+                        <div class="link">Add a Place</div>
+                    </li>
+                    <li>
+                        <div class="link">Travellers' Choice</div>
+                    </li>
+                    <li>
+                        <div class="link">Help Centre</div>
+                    </li>
+                    <li>
+                        <div class="link">Travel Stories</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h3>Tripadvisor Sites</h3>
+                <ul>
+                    <li>
+                        <div class="link">Book tours and attraction tickets on Website.</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="footer__bottom__left">
+                <div class="footer__bottom__left__row">
+                    <img src="https://static.tacdn.com/img2/brand_refresh/Tripadvisor_lockup_horizontal_secondary_registered.svg"
+                        class="footer__bottom__left__row__logo" alt="Tripadvisor Logo">
+                    <div class="footer__bottom__left__row__copyright">© 2026 Tripadvisor | LLC | All rights reserved.
+                    </div>
+                </div>
+                <div class="footer__bottom__left__row">
+                    <div class="link">Terms of Use</div>
+                    <div class="link">Privacy and Cookies Statement</div>
+                    <div class="link">Contact us</div>
+                </div>
+                <p class="footer__text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate saepe numquam vero totam
+                    perferendis, natus maxime repudiandae! Suscipit sed deleniti, excepturi beatae ad, reiciendis
+                    possimus soluta aut ipsa sint odit!
+                </p>
+            </div>
+
+            <div class="footer__bottom__right">
+                <div class="selectors">
+                    <div class="selector">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <div>INR</div> <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="selector">
+                        <div>India</div> <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="social__icons">
+                    <i class="fa-brands fa-facebook link"></i>
+                    <i class="fa-brands fa-x-twitter link"></i>
+                    <i class="fa-brands fa-pinterest link"></i>
+                    <i class="fa-brands fa-instagram link"></i>
+                    <i class="fa-brands fa-tiktok link"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
